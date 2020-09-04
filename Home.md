@@ -5,3 +5,8 @@ Project setup and creation based on instruction for a MongoDB, Express, React, N
 During setup of the Mongo Database we referred to the [official mongoDB documentation](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/) because we were getting errors at step to execute MongoDB as a service (i.e. $ brew services start mongodb).  We found that we needed to run the command including the version (brew services start mongodb-community@4.2) instead.
 
 Instruction discrepancies:- 1) client/source/index.js import for App was incorrect ( app.js ->. /app/index.js ) 2) Instructions showed a pages.jsx file - code actually needed to be in a n index.js file.
+
+
+## Setting up GCP for our project and deploying MoodTracker to the _cloud_
+First we initialised gcloud (gcloud init) within our project, this took us to a authentication page for Gooogle Cloud SDK. Once this was accepted, we then went back to our repo and created a app.yaml file. This contains the instructions used by GCP cloud to our app (Getting this to work was trial and error). In the YAML file we pointed our _handlers_ to our client/public/index.html file. After which we deployed this to GCP (gcloud app deploy). This worked, and we could see our html file had been successfully deployed to (http://moodtrackerapp.appspot.com/). Currently, this does not start our application so we cannot interact or see the app. Next episode, we will figure out how to start our front/backend servers and initialise our database. TBC...
+

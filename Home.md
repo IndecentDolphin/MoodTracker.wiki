@@ -10,3 +10,7 @@ Instruction discrepancies:- 1) client/source/index.js import for App was incorre
 ## Setting up GCP for our project and deploying MoodTracker to the _cloud_
 First we initialised gcloud (gcloud init) within our project, this took us to a authentication page for Gooogle Cloud SDK. Once this was accepted, we then went back to our repo and created a app.yaml file. This contains the instructions used by GCP cloud to our app (Getting this to work was trial and error). In the YAML file we pointed our _handlers_ to our client/public/index.html file. After which we deployed this to GCP (gcloud app deploy). This worked, and we could see our html file had been successfully deployed to (http://moodtrackerapp.appspot.com/). Currently, this does not start our application so we cannot interact or see the app. Next episode, we will figure out how to start our front/backend servers and initialise our database. TBC...
 
+## Hosting our MongoDB
+This step was to get our MongoDB hosted so that it can be used with GCP for when we deploy our application. 
+We followed the Getting Started tutorial for MongoAtlas on their official website to get it started.
+We updated our server/index file to point to our MongoAtlas Cluster hosted database, and it worked a treat. 

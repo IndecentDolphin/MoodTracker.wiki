@@ -16,3 +16,12 @@ We managed to host and run the client by following [this Medium article](https:/
 This step was to get our MongoDB hosted so that it can be used with GCP for when we deploy our application. 
 We followed the Getting Started tutorial for MongoAtlas on their official website to get it started.
 We updated our server/index file to point to our MongoAtlas Cluster hosted database, and it worked a treat. 
+**UPDATE** We have lost the database cluster in the ether and cannot access it through out sign in on MongoAtlas, however it still exists sp thats fine. To access this cluster, we used the Mongo shell in the terminal. These commands help navigate:
+
+```
+mongo <connection string>
+show dbs
+show tables
+use MoodTracker
+db.moods.find()
+```
